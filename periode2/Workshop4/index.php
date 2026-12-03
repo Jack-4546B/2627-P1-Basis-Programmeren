@@ -29,13 +29,14 @@
     <img src="images/Baardagaam met zwarte fedora.png" alt="Fedora">
     <h3>Fedora</h3>
     <p class="prijs">&euro; 14,99</p>
-    <a href="detail.html" class="knop">Bekijk</a>
+    <a href="detail.php" class="knop">Bekijk</a>
 </div>
     
     <div class="product">
         <img src="images/cowboy.png" alt="cowboy"> 
         <h3>cowboy</h3>
         <p class="prijs">&euro; 12,99</p>
+          <a href="detail.php" class="knop">Bekijk</a>
     </div>
 <div class="product">
         <img src="images/ash.png" alt="pokemon">
