@@ -1,8 +1,19 @@
+* {
+    box-sizing: border-box; /* padding telt mee in de breedte */
+}
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Kristen-ITC;
     color: #ffffff;
         margin: 0;
         text-align: center;
+
+                .blok {
+    background-color: #d9480f;
+    color: #ffffff;
+    width: 100px;
+    height: 100px;
+}
 }
 
 #header {
@@ -12,4 +23,24 @@ body {
     text-align: center;   /* tekst in het midden */
     font-size: 32px;
     line-height: 100px;   /* tekst verticaal in het midden: zelfde als de hoogte */
+}
+
+#header {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;   /* naam links, menu rechts */
+    align-items: center;
+}
+
+#menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;   /* geen bolletjes */
+}
+
+#menu a {
+    color: #ffffff;
+    text-decoration: none;
 }

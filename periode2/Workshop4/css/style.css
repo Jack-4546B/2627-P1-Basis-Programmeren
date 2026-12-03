@@ -1,14 +1,19 @@
-body {
-    font-family: Arial, sans-serif;
+* {
+    box-sizing: border-box; /* padding telt mee in de breedte */
+}
+
+.knop {
+    display: inline-block;
+    background-color: #d9480f;
     color: #ffffff;
-        margin: 0;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;   /* geen streep eronder */
 }
 
-#container {
-    width: 960px;
-    margin: 0 auto; /* boven en onder 0, links en rechts automatisch */
+.knop:hover {
+    background-color: #b33c0c;   /* donkerder als je eroverheen gaat */
 }
-
 #header {
     background-color: #000000;
     color: #000000;
@@ -18,19 +23,93 @@ body {
     line-height: 100px;   /* tekst verticaal in het midden: zelfde als de hoogte */
 }
 
+#header {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;   /* naam links, menu rechts */
+    align-items: center;
+}
+
+#menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;   /* geen bolletjes */
+}
+
+#menu a {
+    color: #ffffff;
+    text-decoration: none;
+}
+body {
+    font-family: Arial, Kristen-ITC;
+    color: #ffffff;
+        margin: 0;
+        background-color: #000000;
+
+        .blok {
+    background-color: #d9480f;
+    color: #ffffff;
+    width: 100px;
+    height: 100px;
+}
+}
+.producten {
+    display: flex;
+
+    gap: 20px;
+}
+.product {
+    flex-wrap: wrap;
+    justify-content: wrap;
+    align-items: center;   /* verticaal in het midden */
+    min-height: 120px;
+    background-color: #2e2e2e;
+}
+
+.product img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.product {
+    gap: 10px;   /* 20px tussen elk blok */
+}
+
+#container {
+    width: 100%;
+    margin: 0 auto; /* boven en onder 0, links en rechts automatisch */
+}
+
+#header {
+    background-color: #000000;
+    color: #ffffff;
+    height: 100px;
+    text-align: center;   /* tekst in het midden */
+    font-size: 32px;
+    line-height: 100px;   /* tekst verticaal in het midden: zelfde als de hoogte */
+}
+
 #content {
+    display: flex;
+    flex-wrap:wrap;
     background-color: #000000;
     padding: 20px; /* 20px ruimte aan alle kanten, binnen het blok */
 }
 
 .product {
-    border: 1px solid #cccccc;
+    border: 5px solid #cccccc;
     padding: 10px;           /* ruimte binnen het product */
     margin-bottom: 20px;     /* ruimte onder elk product */
 }
 
 .product img {
     width: 200px;            /* alle productfoto's even breed */
+}
+.detail img {
+    width: 500px;            /* alle productfoto's even breed */
 }
 
 .prijs {
@@ -44,4 +123,58 @@ body {
     color: #000000;
     padding: 20px;
     text-align: center;
+}
+
+.detail {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.detail img {
+    width: 450px;
+    border-radius: 8px;
+}
+
+/* Formulier: maximaal 200px breed */
+.formulier {
+    max-width: 200px;
+}
+
+/* Elk veld: label boven het invoervak, ruimte eronder */
+.veld {
+    margin-bottom: 15px;
+}
+
+.veld label {
+    display: block;          /* label op een eigen regel */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Alle invoervelden even breed */
+.veld input,
+.veld select {
+    width: 30%;
+    padding: 4px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Vinkje en label naast elkaar */
+.vinkje {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.vinkje input {
+    width: auto;
+}
+
+input.knop {
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
 }
