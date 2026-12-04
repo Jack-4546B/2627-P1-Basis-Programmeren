@@ -30,7 +30,7 @@
         <li><a href="#">Contact</a></li>
     </ul>
 </div> <!-- einde header -->
-<a href="index.html">&larr; Terug naar alle kleding</a>
+<a href="index.php">&larr; Terug naar alle kleding</a>
 
 
 <div class="detail">
@@ -39,18 +39,6 @@
         <h2>Fedora</h2>
         <p class="prijs">&euro; 14,99</p>
         <p>Uw baardagaam kan een echte mafia baas worden.</p>
-        <a href="bestellen.php" class="knop">Bestellen</a>
-    </div>
-</div>
-
-
-
-<div class="detail">
-    <img src="images/cowboy.png" alt="cowboy">
-    <div class="info">
-        <h2>Cowboy</h2>
-        <p class="prijs">&euro; 12,99</p>
-        <p>Its high noon.</p>
         <a href="bestellen.php" class="knop">Bestellen</a>
     </div>
 </div>

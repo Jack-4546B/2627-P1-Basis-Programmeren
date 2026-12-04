@@ -55,7 +55,7 @@
 </div>
 
 
-<input type="submit" value="Bestelling plaatsen" class="knop">
+      <a href="dankje.php" class="knop">Bestellen</a>
 
 <p>Meer weten over baardagaamen? Kijk op <a href="https://nl.wikipedia.org/wiki/Baardagame" target="_blank">Wikipedia</a>.</p>
 
