@@ -46,20 +46,20 @@
     <div class="product">
         <img src="images/gothic.png" alt="Warme vleermuis">
         <h3>Warme vleermuis</h3>
-        <p class="prijs">&euro; 39,99</p>
+        <p class="prijs">&euro; 29,99</p>
         <a href="detail4.php" class="knop">Bekijk</a>
     </div>
     <div class="product">
         <img src="images/chef.png" alt="kok">
         <h3>Master chef</h3>
-        <p class="prijs">&euro; 49,99</p>
+        <p class="prijs">&euro; 29,99</p>
         <a href="detail5.php" class="knop">Bekijk</a>
     </div>
     
     <div class="product">
         <img src="images/Zilla.png" alt="godzilla">
         <h3>King of the monsters</h3>
-        <p class="prijs">&euro; 69,99</p>
+        <p class="prijs">&euro; 34,99</p>
         <a href="detail6.php" class="knop">Bekijk</a>
     </div>
 </div> <!-- einde content -->

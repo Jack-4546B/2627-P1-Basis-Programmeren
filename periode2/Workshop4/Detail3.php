@@ -36,7 +36,7 @@
 <div class="detail">
     <img src="images/ash.png" alt="Ash">
     <div class="info">
-        <h2>Fedora</h2>
+        <h2>Pokemon trainer</h2>
         <p class="prijs">&euro; 9,99</p>
         <p>Gotta catch all these bugs!</p>
         <a href="bestellen.php" class="knop">Bestellen</a>

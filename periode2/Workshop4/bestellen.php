@@ -13,34 +13,35 @@
         }
     </style>
 
-<h2>Bestellen: Fedora</h2>
+<h2>Bestellen kleding</h2>
 
-<form class="formulier">
+<form class="formulier" id="bestelformulier" action="dankje.php" method="post">
 
 </form>
 <div class="veld">
     <label for="voornaam">Voornaam</label>
-    <input type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Hector" required>
+    <input form="bestelformulier" type="text" id="voornaam" name="voornaam" placeholder="Bijvoorbeeld: Hector" required>
 </div>
 
 <div class="veld">
     <label for="achternaam">Achternaam</label>
-    <input type="text" id="achternaam" name="achternaam" required>
+    <input form="bestelformulier" type="text" id="achternaam" name="achternaam" required>
 </div>
 
 <div class="veld">
     <label for="email">E-mailadres</label>
-    <input type="email" id="email" name="email" required>
+    <input form="bestelformulier" type="email" id="email" name="email" required>
 </div>
 
 <div class="veld">
     <label for="aantal">Aantal</label>
-    <input type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
+    <input form="bestelformulier" type="number" id="aantal" name="aantal" min="1" max="10" value="1" required>
 </div>
 
 <div class="veld">
     <label for="maat">Maat</label>
-    <select id="maat" name="maat">
+    <select form="bestelformulier" id="maat" name="maat" required>
+        <option value="">Kies een maat</option>
         <option value="Baby">Baby</option>
         <option value="Tiener">Tiener</option>
         <option value="Jong volwassen">Jong volwassen</option>
@@ -50,14 +51,14 @@
 </div>
 
 <div class="veld vinkje"></div>
-    <input type="checkbox" id="voorwaarden" name="voorwaarden" required>
+    <input form="bestelformulier" type="checkbox" id="voorwaarden" name="voorwaarden" required>
     <label for="voorwaarden">Ik ga akkoord met de voorwaarden</label>
 </div>
 
 
-      <a href="dankje.php" class="knop">Bestellen</a>
+      <button type="submit" form="bestelformulier" class="knop">Bestellen</button>
 
-<p>Meer weten over baardagaamen? Kijk op <a href="https://nl.wikipedia.org/wiki/Baardagame" target="_blank">Wikipedia</a>.</p>
+<p>Meer weten over baardagamen? Kijk op <a href="https://nl.wikipedia.org/wiki/Baardagame" target="_blank">Wikipedia</a>.</p>
 
 </body>
 </html>

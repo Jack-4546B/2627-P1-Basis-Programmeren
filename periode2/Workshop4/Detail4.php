@@ -36,8 +36,8 @@
 <div class="detail">
     <img src="images/gothic.png" alt="Vleermuis">
     <div class="info">
-        <h2>Fedora</h2>
-        <p class="prijs">&euro; 39,99</p>
+        <h2>Warme vleermuis</h2>
+        <p class="prijs">&euro; 29,99</p>
         <p>Voor in de winter zodat uw baardagaam warm blijft buiten zijn terrarium.</p>
         <a href="bestellen.php" class="knop">Bestellen</a>
     </div>

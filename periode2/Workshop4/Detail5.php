@@ -37,7 +37,7 @@
     <img src="images/Chef.png" alt="chef">
     <div class="info">
         <h2>Master Chef</h2>
-        <p class="prijs">&euro; 49,99</p>
+        <p class="prijs">&euro; 29,99</p>
         <p>Hells kitchen? ja voor de insecten.</p>
         <a href="bestellen.php" class="knop">Bestellen</a>
     </div>

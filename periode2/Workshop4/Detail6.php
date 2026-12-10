@@ -36,8 +36,8 @@
 <div class="detail">
     <img src="images/Zilla.png" alt="godzilla">
     <div class="info">
-        <h2>King of the monsters</h2>
-        <p class="prijs">&euro; 69,99</p>
+        <h2>King of the</h2>
+        <p class="prijs">&euro; 34,99</p>
         <p>SPECIAL! als uw baardagaam boos word, wordt zijn rug blauw.</p>
         <a href="bestellen.php" class="knop">Bestellen</a>
     </div>
