@@ -16,7 +16,6 @@
 
 <body>
     <div id="container">
-<div id="header">BaardaKleding</div> <!-- einde header -->
 <link rel="stylesheet" href="css/style.css">
 <div id="content">Hier komt de kleding.</div> <!-- einde content -->
 
